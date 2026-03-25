@@ -6,6 +6,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shipstone.MediatorTest", "t
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shipstone.Mediator", "src\Shipstone.Mediator.csproj", "{12B98E6C-FC18-4970-8010-21089762FE1D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shipstone.MediatorCli", "cli\Shipstone.MediatorCli.csproj", "{BAB5F5F5-601D-4513-8DC9-210C3E579A01}"
+EndProject
 
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -26,5 +28,9 @@ Global
 		{12B98E6C-FC18-4970-8010-21089762FE1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{12B98E6C-FC18-4970-8010-21089762FE1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{12B98E6C-FC18-4970-8010-21089762FE1D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BAB5F5F5-601D-4513-8DC9-210C3E579A01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BAB5F5F5-601D-4513-8DC9-210C3E579A01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BAB5F5F5-601D-4513-8DC9-210C3E579A01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BAB5F5F5-601D-4513-8DC9-210C3E579A01}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
